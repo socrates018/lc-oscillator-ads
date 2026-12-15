@@ -3,6 +3,8 @@
 Keysight ADS (Advanced Design System) schematic project for an LC/BJT oscillator, created as part of an Analog Circuits Laboratory course.
 
 > Archived course project, published later for reference.
+>
+> ⚠️ This project may be incomplete due to partial file loss.
 
 ![LC oscillator](media/oscillator-1.jpg)
 
