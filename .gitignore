@@ -1,0 +1,18 @@
+# ADS / Keysight simulation outputs
+data/*.ds
+data/*_data/
+*.log
+*.cdslck
+*.dds~
+saved.wrkstate
+search_history.log
+navigator.opt
+dds.cfg.local
+
+# OS / editor junk
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*~

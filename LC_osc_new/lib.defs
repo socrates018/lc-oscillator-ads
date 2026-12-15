@@ -1,0 +1,4 @@
+INCLUDE $HPEESOF_DIR/oalibs/analog_rf.defs
+INCLUDE C:/oalib/Analog_Parts_vendor_kit/lib.defs
+DEFINE LC_osc_new_lib LC_osc_new_lib
+ASSIGN LC_osc_new_lib libMode shared
